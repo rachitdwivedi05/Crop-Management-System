@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dev-server.log
+*.log
+.vite/
+screenshots/
+.env
+.env.*
+!.env.example
+!server/.env.example
+!client/.env.example
+uploads/
+server/uploads/
+client/dist/
+server/node_modules/
+client/node_modules/
